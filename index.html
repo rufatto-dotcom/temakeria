@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aseyori Temakeria</title>
+  <meta name="description" content="Aseyori Temakeria — temakis, combinados e pratos quentes feitos na hora. Peça pelo WhatsApp.">
+  <meta name="theme-color" content="#140c0a">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand" aria-label="Aseyori, início">
+        <img src="assets/logo.png" alt="" width="40" height="40">
+        <span>Aseyori</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#visite">Visite</a>
+        <a href="#pedido" class="btn btn-small">Peça agora</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="kicker">Temakeria &bull; Feito na hora</p>
+          <h1>Temaki feito na hora,<br><span class="grad">do jeito que tem que ser.</span></h1>
+          <p class="lead">Peixe fresco, alga crocante e arroz no ponto. Monte o seu ou escolha um dos nossos clássicos.</p>
+          <div class="hero-cta">
+            <a href="#pedido" class="btn">Pedir pelo WhatsApp</a>
+            <a href="#cardapio" class="btn btn-ghost">Ver cardápio</a>
+          </div>
+        </div>
+        <div class="hero-logo">
+          <img src="assets/logo.png" alt="Logo Aseyori" width="420" height="420">
+        </div>
+      </div>
+    </section>
+
+    <section class="destaques" aria-label="Diferenciais">
+      <div class="wrap destaques-grid">
+        <div class="destaque">
+          <span class="destaque-icon" aria-hidden="true">🐟</span>
+          <h3>Peixe fresco</h3>
+          <p>Salmão e atum selecionados todos os dias.</p>
+        </div>
+        <div class="destaque">
+          <span class="destaque-icon" aria-hidden="true">🔥</span>
+          <h3>Feito na hora</h3>
+          <p>Alga crocante: o temaki é montado só quando você pede.</p>
+        </div>
+        <div class="destaque">
+          <span class="destaque-icon" aria-hidden="true">🛵</span>
+          <h3>Delivery</h3>
+          <p>Peça pelo WhatsApp e receba em casa.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cardapio" id="cardapio">
+      <div class="wrap">
+        <h2>Cardápio</h2>
+        <p class="section-lead">Uma amostra do que sai da nossa cozinha.</p>
+
+        <div class="tabs" role="tablist" aria-label="Categorias do cardápio">
+          <button class="tab is-active" role="tab" aria-selected="true" data-cat="temakis">Temakis</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="combinados">Combinados</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="quentes">Quentes</button>
+          <button class="tab" role="tab" aria-selected="false" data-cat="bebidas">Bebidas</button>
+        </div>
+
+        <ul class="menu-list" id="menu-list" aria-live="polite"></ul>
+        <p class="menu-note">* Cardápio e preços ilustrativos.</p>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <div class="wrap sobre-inner">
+        <div class="sobre-text">
+          <h2>Sobre a Aseyori</h2>
+          <p>A Aseyori nasceu da vontade de servir um temaki honesto: ingredientes frescos, porção generosa e preparo na frente do cliente.</p>
+          <p>Nosso símbolo, uma fênix em chamas, representa o que buscamos todo dia: renovar o sabor sem perder a tradição.</p>
+        </div>
+        <ul class="numeros">
+          <li><strong>20+</strong><span>opções de temaki</span></li>
+          <li><strong>100%</strong><span>montado na hora</span></li>
+          <li><strong>7</strong><span>dias por semana</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="visite" id="visite">
+      <div class="wrap visite-grid">
+        <div class="card">
+          <h2>Horário</h2>
+          <dl class="horario">
+            <div><dt>Seg a Qui</dt><dd>18h às 23h</dd></div>
+            <div><dt>Sex e Sáb</dt><dd>18h às 00h</dd></div>
+            <div><dt>Domingo</dt><dd>18h às 23h</dd></div>
+          </dl>
+          <p class="status" id="status"></p>
+        </div>
+        <div class="card">
+          <h2>Onde estamos</h2>
+          <p>Rua Exemplo, 123 &ndash; Centro<br>Sua Cidade &ndash; UF</p>
+          <a class="link" href="https://maps.google.com" target="_blank" rel="noopener">Abrir no mapa &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pedido" id="pedido">
+      <div class="wrap pedido-inner">
+        <h2>Bateu a fome?</h2>
+        <p>Chama a gente no WhatsApp e faça seu pedido.</p>
+        <a href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." class="btn btn-big" target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+        <a href="https://instagram.com" class="link" target="_blank" rel="noopener">@aseyori.temakeria</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year">2026</span> Aseyori Temakeria</p>
+      <a class="northstack" href="https://github.com/rufatto-dotcom/northstack" target="_blank" rel="noopener" aria-label="Site desenvolvido por NorthStack">
+        <span>Desenvolvido por</span>
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M4 30 L16 10 L22 20 L28 8 L36 30 Z" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linejoin="round" stroke-linecap="round" />
+        </svg>
+        <strong>NorthStack</strong>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
