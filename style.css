@@ -135,7 +135,8 @@ h3 { font-size: 1.4rem; }
 .hero h1 { font-size: clamp(2.3rem, 5vw, 3.8rem); }
 .hero-text p { color: var(--muted); font-size: 1.15rem; max-width: 40ch; margin: 0 0 2rem; }
 .hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 1.6rem; }
-.foto-hero { aspect-ratio: 5 / 6; }
+.foto-hero { margin: 0; }
+.foto-hero img { width: 100%; height: auto; border-radius: 4px; box-shadow: 0 20px 50px -30px rgba(120, 40, 10, .5); }
 
 /* ---------- Faixa ---------- */
 .faixa { background: var(--green); color: #f1ede4; }
@@ -236,7 +237,7 @@ address { font-style: normal; font-size: 1.2rem; margin-bottom: 1.2rem; }
 
   .hero { padding: 2rem 0 3rem; }
   .hero-inner, .casa-inner, .visite-inner { grid-template-columns: 1fr; gap: 2rem; }
-  .foto-hero { aspect-ratio: 4 / 3; order: -1; }
+  .foto-hero { order: -1; }
   .hero-cta .btn { flex: 1 1 100%; text-align: center; }
   .hero-cta .link-arrow { margin-inline: auto; }
 
